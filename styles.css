@@ -509,12 +509,50 @@ textarea:focus {
   .editor-panel {
     position: static;
   }
+
+  .history-panel {
+    max-height: 42vh;
+    overflow-y: auto;
+  }
 }
 
 @media (max-width: 560px) {
   .editor-panel,
   .history-panel {
     padding: 18px;
+  }
+
+  .app-shell {
+    gap: 10px;
+  }
+
+  .brand-row,
+  .history-header {
+    margin-bottom: 12px;
+  }
+
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  .diary-form {
+    gap: 8px;
+  }
+
+  textarea {
+    min-height: 72px;
+  }
+
+  .biorhythm {
+    display: none;
+  }
+
+  .history-panel {
+    max-height: 38vh;
   }
 
   .brand-row,
@@ -530,11 +568,17 @@ textarea:focus {
   }
 
   .mood-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px;
   }
 
   .mood-option {
-    min-height: 76px;
+    min-height: 58px;
+    font-size: 0.68rem;
+  }
+
+  .mood-face {
+    font-size: 1.35rem;
   }
 
   .list-tools select {
